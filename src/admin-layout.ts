@@ -26,7 +26,7 @@ type ViewDoc = {
   fields: Record<string, FieldDoc>;
 };
 
-export const LAYOUT_VERSION = 22;
+export const LAYOUT_VERSION = 23;
 
 const seoField: FieldDoc = {
   label: 'SEO & sharing',
@@ -160,7 +160,7 @@ export const CONTENT_TYPES: Record<string, ViewDoc> = {
       slug: {
         label: 'URL',
         description:
-          'The page address: home, news, projects, companies, countries, insights, learning-center, technology, reports, opinion, interviews, events, about.',
+          'The page address: home, news, projects, companies, countries, insights, learning-center, technology, reports, opinion, interviews, events, about, privacy-policy, terms-of-use.',
       },
       sections: {
         label: 'Sections',
@@ -499,6 +499,23 @@ export const COMPONENTS: Record<string, ViewDoc> = {
       left: { label: 'Left column', description: 'Leave a blank line between paragraphs.' },
       right: { label: 'Right column' },
       note: { label: 'Small line under the text' },
+    },
+  },
+  'sections.document': {
+    mainField: 'slug',
+    edit: [['slug', 'last_updated'], ['intro'], ['body']],
+    fields: {
+      slug: SECTION_SLUG,
+      last_updated: {
+        label: 'Last updated',
+        description: 'Shown above the title as the month and year. Change it when the text changes.',
+      },
+      intro: { label: 'Intro', description: 'One or two sentences under the title.' },
+      body: {
+        label: 'Text',
+        description:
+          'Start each clause with a Heading 2 that begins with its number ("4. How we use personal data"). A link to "#clause-4" then jumps to that clause.',
+      },
     },
   },
   'shared.text-item': {

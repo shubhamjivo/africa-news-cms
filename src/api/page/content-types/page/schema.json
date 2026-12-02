@@ -27,7 +27,8 @@
         "sections.insight-list",
         "sections.text-columns",
         "sections.item-grid",
-        "sections.people"
+        "sections.people",
+        "sections.document"
       ]
     },
     "seo": {

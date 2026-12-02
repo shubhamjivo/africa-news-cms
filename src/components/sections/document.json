@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_sections_documents",
+  "info": {
+    "displayName": "Document",
+    "icon": "file",
+    "description": "A long text page such as the Privacy Policy or Terms of Use"
+  },
+  "options": {},
+  "attributes": {
+    "slug": {
+      "type": "string",
+      "required": true,
+      "regex": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "intro": {
+      "type": "text"
+    },
+    "last_updated": {
+      "type": "date"
+    },
+    "body": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "required": true
+    }
+  }
+}
